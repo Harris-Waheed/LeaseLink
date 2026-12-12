@@ -46,7 +46,7 @@ The frontend is a React single-page application styled with Tailwind CSS. The ba
 
 - **Lease overview** — property, unit, lease dates, rent amount, tenant status, and a link to the lease agreement.
 - **Rent payments** — current balance, payment history, and a payment flow with proof-of-payment upload.
-- **Maintenance requests** — submit issues with priority and description, monitor progress, and remove pending requests.
+- **Maintenance requests** — submit issues with priority and description, monitor progress, and remove requests.
 - **Account security** — OTP-based password recovery.
 
 Only email addresses registered by an administrator can create a tenant account.
@@ -192,7 +192,7 @@ MAIL_FROM=your_sender_address
 MAIL_PORT=465
 MAIL_SERVER=smtp.example.com
 
-CLOUDINARY_URL=cloudinary://<api_key>:<api_secret>@<cloud_name>
+CLOUDINARY_URL=cloudinary://API_KEY:API_SECRET@CLOUD_NAME
 ```
 
 > `database.py` currently points to a Neon PostgreSQL instance. If you deploy against a different database, update the connection string there before starting the server.

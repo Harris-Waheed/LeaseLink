@@ -70,10 +70,9 @@ Only email addresses registered by an administrator can create a tenant account.
 </p>
 
 <p align="center">
-  <img src="docs/assets/Screenshot%20(1773).png" alt="Tenant management" width="49%" />
   <img src="docs/assets/Screenshot%20(1774).png" alt="Lease management" width="49%" />
   <br />
-  <sub>Tenant and lease management</sub>
+  <sub>lease management</sub>
 </p>
 
 <p align="center">

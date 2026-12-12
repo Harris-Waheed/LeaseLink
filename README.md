@@ -11,7 +11,6 @@ LeaseLink brings properties, tenants, leases, payments, and maintenance into a s
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
-[![GitHub stars](https://img.shields.io/github/stars/Harris-Waheed/LeaseLink?style=flat-square&logo=github&label=Stars)](https://github.com/Harris-Waheed/LeaseLink/stargazers)
 
 [Overview](#overview) · [Features](#features) · [Screenshots](#screenshots) · [Architecture](#architecture) · [Tech Stack](#tech-stack) · [Getting Started](#getting-started) · [API](#api-documentation) · [Project Structure](#project-structure)
 

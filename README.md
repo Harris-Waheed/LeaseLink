@@ -117,23 +117,12 @@ Only email addresses registered by an administrator can create a tenant account.
 ## Architecture
 
 ```mermaid
-flowchart LR
-    subgraph Client["React SPA"]
-        UI["Vite + React 19<br/>Tailwind CSS"]
-    end
+flowchart TB
+    UI["React SPA<br/>Vite + React 19<br/>Tailwind CSS"] -->|"HTTPS / JSON"| API["FastAPI<br/>JWT authentication"]
 
-    subgraph Server["FastAPI"]
-        API["REST API<br/>JWT authentication"]
-        Mail["Mail service<br/>OTP delivery"]
-    end
-
-    DB[("PostgreSQL<br/>Neon")]
-    Storage[("Cloudinary<br/>images and PDFs")]
-
-    UI -->|"HTTPS / JSON"| API
-    API -->|"asyncpg"| DB
-    API -->|"upload / delete"| Storage
-    API --> Mail
+    API -->|"asyncpg"| DB[("PostgreSQL<br/>Neon")]
+    API -->|"upload / delete"| Storage[("Cloudinary<br/>images and PDFs")]
+    API -->|"OTP email"| Mail["SMTP<br/>mail service"]
 ```
 
 The backend exposes role-scoped routers under `/admin`, `/prop`, `/tenant`, `/lease`, `/pay`, `/maintain`, `/dashboard`, and `/tenants`. Core operations are implemented as PostgreSQL stored procedures, while Cloudinary handles property images, tenant photos, payment references, and lease PDFs.
